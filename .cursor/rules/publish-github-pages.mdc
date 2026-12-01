@@ -5,7 +5,7 @@ alwaysApply: true
 
 # Publish website updates
 
-This project is published from `main` to GitHub Pages at https://aaaa-web-deploy.github.io/INFS1/. The workflow in `.github/workflows/pages.yml` deploys on every push to `main`.
+This project is published from `main` to GitHub Pages at https://fortniteinfinite.xyz/. The workflow in `.github/workflows/pages.yml` deploys on every push to `main`. Keep `CNAME` in the published site so the custom domain stays attached.
 
 When you change the website (HTML, CSS, JS, config, or assets):
 

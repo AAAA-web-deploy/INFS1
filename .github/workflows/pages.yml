@@ -28,7 +28,7 @@ jobs:
       - name: Assemble site
         run: |
           mkdir -p _site
-          cp index.html style.css app.js config.js _site/
+          cp index.html style.css app.js config.js CNAME _site/
           cp -a assets _site/assets
           touch _site/.nojekyll
 
