@@ -5,7 +5,7 @@ window.INFS1_CONFIG = Object.freeze({
   network: 'Ethereum',
   supply: '1,000,000,000 (1B)',
   tax: '0%',
-  contractAddress: '', // Ethereum 0x address, exactly 40 hexadecimal digits after 0x.
+  contractAddress: '0xc6d66f577fb9b242d6f6f6788827dff1ef2a1031', // Ethereum 0x address, exactly 40 hexadecimal digits after 0x.
   buyUrl: '', // Optional custom HTTPS swap URL. Otherwise official Uniswap swap is used once CA is set.
   xUrl: 'https://x.com/INFS1_ETH',
   telegramUrl: 'https://t.me/INFS1_ETH',
