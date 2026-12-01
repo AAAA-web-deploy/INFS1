@@ -8,6 +8,6 @@ window.INFS1_CONFIG = Object.freeze({
   contractAddress: '', // Ethereum 0x address, exactly 40 hexadecimal digits after 0x.
   buyUrl: '', // Optional custom HTTPS swap URL. Otherwise official Uniswap swap is used once CA is set.
   xUrl: 'https://x.com/INFS1_ETH',
-  telegramUrl: '', // Example: https://t.me/your_group
+  telegramUrl: 'https://t.me/INFS1_ETH',
   originUrl: 'https://www.fortnite.com/' // Replace with a verified original announcement if desired.
 });
