@@ -1,0 +1,16 @@
+---
+description: After website updates, push main and let GitHub Pages republish the live site
+alwaysApply: true
+---
+
+# Publish website updates
+
+This project is published from `main` to GitHub Pages at https://aaaa-web-deploy.github.io/INFS1/. The workflow in `.github/workflows/pages.yml` deploys on every push to `main`.
+
+When you change the website (HTML, CSS, JS, config, or assets):
+
+1. Commit the update on `main`.
+2. Push `main` to `origin` (`https://github.com/AAAA-web-deploy/INFS1.git`).
+3. Confirm the "Publish GitHub Pages" workflow succeeds, then tell the user the live URL.
+
+Do not force-push. Do not change git config. Leave secrets and unpublished contract details out of commits.
